@@ -1,10 +1,6 @@
-Voici la premiere page du wiki de glorria 
-en vrai c'est juste un teste
+Glorria est un PVP/Faction moddde
+Il passe actuellement en V.1.1
 
-voila 
+Voici donc un petit WIKI pour vous y retouvez si 
+vous etes nouveau
 
-...
-
-...
-
-j'ai plus rien a dire
